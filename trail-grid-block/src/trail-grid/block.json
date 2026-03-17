@@ -1,0 +1,89 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "trail-grid/block",
+  "version": "1.0.0",
+  "title": "Trail Grid",
+  "category": "media",
+  "icon": "grid-view",
+  "description": "Interactive CSS trail grid with hover animations.",
+  "keywords": ["grid", "animation", "interactive", "trail", "hover"],
+  "textdomain": "trail-grid-block",
+  "attributes": {
+    "cols": {
+      "type": "integer",
+      "default": 20
+    },
+    "rows": {
+      "type": "integer",
+      "default": 10
+    },
+    "theme": {
+      "type": "string",
+      "default": "system",
+      "enum": ["system", "light", "dark"]
+    },
+    "headingText": {
+      "type": "string",
+      "default": "hey."
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "charMode": {
+      "type": "string",
+      "default": "single",
+      "enum": ["single", "text"]
+    },
+    "gridChar": {
+      "type": "string",
+      "default": "+"
+    },
+    "gridText": {
+      "type": "string",
+      "default": "HELLO"
+    },
+    "fontSize": {
+      "type": "integer",
+      "default": 32
+    },
+    "transitionDuration": {
+      "type": "number",
+      "default": 0.8
+    },
+    "colorSaturation": {
+      "type": "integer",
+      "default": 80
+    },
+    "colorLightness": {
+      "type": "integer",
+      "default": 50
+    },
+    "showBackground": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true,
+      "text": false,
+      "gradients": false
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": false
+    },
+    "dimensions": {
+      "minHeight": true
+    },
+    "interactivity": true
+  },
+  "viewScriptModule": "file:./view.js",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

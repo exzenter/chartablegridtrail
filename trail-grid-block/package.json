@@ -1,0 +1,20 @@
+{
+  "name": "trail-grid-block",
+  "version": "1.0.0",
+  "description": "Interactive trail grid Gutenberg block",
+  "scripts": {
+    "build": "cross-env WP_EXPERIMENTAL_MODULES=true npx wp-scripts build",
+    "start": "cross-env WP_EXPERIMENTAL_MODULES=true npx wp-scripts start",
+    "lint:js": "npx wp-scripts lint-js",
+    "lint:css": "npx wp-scripts lint-style",
+    "packages-update": "npx wp-scripts packages-update",
+    "plugin-zip": "npx wp-scripts plugin-zip"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "@wordpress/interactivity": "^6.0.0"
+  }
+}

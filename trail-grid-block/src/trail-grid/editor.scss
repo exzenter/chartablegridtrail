@@ -1,0 +1,20 @@
+/**
+ * Editor-only styles for Trail Grid Block.
+ */
+
+@use "./style.scss";
+
+.wp-block-trail-grid-block {
+  // Disable cursor:none in editor so users can still click
+  .trail-grid-block__grid {
+    cursor: default;
+  }
+
+  // Hint text in inspector
+  .trail-grid-block__hint {
+    font-size: 12px;
+    color: #757575;
+    margin: 0;
+    line-height: 1.4;
+  }
+}
